@@ -1,3 +1,5 @@
+You will find `Download` and `Installation instructions` included on the [Releases](https://github.com/TheGrayAlien/DemeoMods/releases) page.
+
 New Rulesets:
 =============
 - Demeo Revolutions
