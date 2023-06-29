@@ -3,6 +3,8 @@
 This is a customized rebuild of the [House Rules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules) mod to create a very specific set of rulesets! Generally this mod will always be built off of the latest House Rules updates but with my additional rules and rulesets added.
 You will find `Download` and `Installation instructions` included on the [Releases](https://github.com/TheGrayAlien/DemeoMods/releases) page.
 
+### So, what is different?
+
 New Rulesets:
 =============
 - Demeo Revolutions
