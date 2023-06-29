@@ -1,4 +1,3 @@
-# DemeoMods
 New Rulesets:
 =============
 - Demeo Revolutions
