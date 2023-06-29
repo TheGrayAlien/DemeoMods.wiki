@@ -1,6 +1,6 @@
 ### About this Mod
 
-This is a very customized rebuild of the [House Rules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules) mod to create a very specific set of rulesets!
+This is a customized rebuild of the [House Rules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules) mod to create a very specific set of rulesets!
 You will find `Download` and `Installation instructions` included on the [Releases](https://github.com/TheGrayAlien/DemeoMods/releases) page.
 
 New Rulesets:
