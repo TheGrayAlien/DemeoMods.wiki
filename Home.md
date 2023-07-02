@@ -3,7 +3,7 @@
 
 About the Demeo Revolutions Mod
 ==============
-This is a customized rebuild of the [House Rules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules) mod to create a very specific set of rules and rulesets! These changes won't be incorporated into the main House Rules mod itself because they require coding to trigger events based on the rulesets. Generally this mod will always be built off of the latest House Rules updates but with my additional rules and rulesets added, so you can still use/create custom rulesets of your own.
+This is a customized rebuild of the [House Rules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules) mod to create a very specific set of rules and rulesets! These changes won't be incorporated into the main House Rules mod itself because they require hardcoding rules to trigger events based on the rulesets and there's no way to do it in a JSON. Generally this mod will always be built off of the latest House Rules updates but with my additional rules and rulesets added, so you can still use/create custom rulesets of your own.
 
 Installation
 ============
